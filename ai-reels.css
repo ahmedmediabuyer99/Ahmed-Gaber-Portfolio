@@ -1,0 +1,6 @@
+.video-poster.landscape {
+  background: #0d1322;
+}
+.video-poster.landscape img {
+  object-fit: contain;
+}

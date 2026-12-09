@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="دار الهيل، نموذج صفحة هبوط لمتجر قهوة سعودية مع اختيار العبوة وتجربة السلة.">
+  <meta name="theme-color" content="#21130d">
+  <title>دار الهيل | نموذج صفحة هبوط لمتجر سعودي</title>
+  <link rel="icon" href="../../assets/brand/ahmed-mark.png">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../demo.css">
+  <script src="../demo.js" defer></script>
+</head>
+<body class="coffee">
+  <div class="demo-bar">
+    <div class="wrap">
+      <span>متجر تصوّري · تجربة سلة</span>
+      <a href="../../index.html#landing-pages">العودة للبورتفوليو</a>
+    </div>
+  </div>
+  <header class="wrap nav" id="top">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span> دار الهيل</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a class="nav-link" href="#blend">عن الخلطة</a>
+      <a class="button small" href="#order">اختر عبوتك</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">قهوة سعودية بالهيل</p>
+        <h1 id="hero-title">الضيافة تبدأ<br><em>من أول فنجان.</em></h1>
+        <p>خلطة قهوة بتحميص خفيف ولمسة هيل. اختر عبوة تكفي فنجان الصباح أو حجمًا أكبر لضيافة المجلس.</p>
+        <div class="hero-actions">
+          <a class="button" href="#order">اختر عبوتك <span aria-hidden="true">↓</span></a>
+          <a class="button outline" href="#blend">تعرّف على الخلطة</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="../../assets/landing-pages/dar-alhail-hero.webp" alt="عبوة قهوة بجانب دلة نحاسية وفناجين وهيل" width="1080" height="1350" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="section band" id="order" aria-labelledby="order-title">
+      <div class="wrap conversion">
+        <div class="conversion-copy">
+          <h2 id="order-title">عبوة تناسب قهوتك</h2>
+          <p>حدد الحجم والكمية. يتحدّث الإجمالي مباشرة قبل مراجعة السلة.</p>
+        </div>
+        <form class="demo-form" data-demo="coffee" aria-label="سلة القهوة التجريبية">
+          <fieldset>
+            <legend>حجم العبوة</legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="pack" value="٢٥٠ جم" data-price="38" required checked>
+                <span><strong>٢٥٠ جم</strong><small>٣٨ ريال</small></span>
+              </label>
+              <label class="option">
+                <input type="radio" name="pack" value="٥٠٠ جم" data-price="65" required>
+                <span><strong>٥٠٠ جم</strong><small>٦٥ ريال</small></span>
+              </label>
+            </div>
+          </fieldset>
+          <label class="field">
+            <span>الكمية</span>
+            <select name="quantity" id="quantity">
+              <option value="1">عبوة واحدة</option>
+              <option value="2">عبوتان</option>
+              <option value="3">٣ عبوات</option>
+              <option value="4">٤ عبوات</option>
+              <option value="5">٥ عبوات</option>
+            </select>
+          </label>
+          <div class="form-footer">
+            <button class="button" type="submit">راجع السلة</button>
+            <output class="total" for="quantity" id="order-total" aria-label="إجمالي السلة">٣٨ ريال</output>
+          </div>
+          <p id="demo-result" class="result" role="status"></p>
+          <noscript>تحتاج تجربة النموذج إلى تفعيل JavaScript.</noscript>
+        </form>
+      </div>
+    </section>
+    <section class="wrap section" id="blend" aria-labelledby="blend-title">
+      <div class="section-heading">
+        <h2 id="blend-title">عن الخلطة</h2>
+        <p>قهوة خفيفة التحميص مع نكهة الهيل. نفس الخلطة في الحجمين.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>أي عبوة أختار؟</summary>
+          <p>ابدأ بعبوة ٢٥٠ جم للتجربة، واختر ٥٠٠ جم إذا تحضّر القهوة بانتظام أو للضيوف.</p>
+        </details>
+        <details>
+          <summary>كيف تُقدم؟</summary>
+          <p>قدّمها في الدلة مع فناجين صغيرة وتمر للضيافة.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>تصميم وتطوير أحمد جابر</span>
+      <a href="../../index.html#landing-pages">استعرض باقي صفحات الهبوط</a>
+    </div>
+  </footer>
+</body>
+</html>

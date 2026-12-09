@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="رِواق، نموذج صفحة هبوط عقارية يعرض المساحات السكنية ويتيح تجربة طلب معاينة.">
+  <meta name="theme-color" content="#f6f4eb">
+  <title>رِواق | نموذج صفحة هبوط عقارية</title>
+  <link rel="icon" href="../../assets/brand/ahmed-mark.png">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../demo.css">
+  <script src="../demo.js" defer></script>
+</head>
+<body class="riwaq">
+  <div class="demo-bar">
+    <div class="wrap">
+      <span>مشروع سكني تصوّري · نموذج تفاعلي</span>
+      <a href="../../index.html#landing-pages">العودة للبورتفوليو</a>
+    </div>
+  </div>
+  <header class="wrap nav" id="top">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span> رِواق</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a class="nav-link" href="#community">الحياة في رِواق</a>
+      <a class="button small" href="#visit">جرّب طلب معاينة</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">رِواق للمساكن</p>
+        <h1 id="hero-title">بيت أهدى.<br><em>مساحة أوسع ليومك.</em></h1>
+        <p>شقق بتوزيع مرن للعيلة، وشرفات مفتوحة على فناء أخضر. اختار المساحة اللي تناسبك وتخيّل يومك في رِواق.</p>
+        <div class="hero-actions">
+          <a class="button" href="#visit">قارن المساحات <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="../../assets/landing-pages/riwaq-hero.webp" alt="تصوّر لفناء أخضر تحيط به مبانٍ سكنية من الحجر الفاتح" width="1080" height="1350" fetchpriority="high">
+        <figcaption class="hero-caption">تصوّر للفناء السكني</figcaption>
+      </figure>
+    </section>
+    <section class="section band" id="community" aria-labelledby="community-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="community-title">من الشقة للفناء</h2>
+          <p>اختار توزيع بيتك، وشوف إزاي المساحات المشتركة تكمل استخدامك للمكان.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <h3>فناء داخلي مزروع</h3>
+            <p>ممرات للمشي وجلسات قريبة من مداخل العمارات.</p>
+          </article>
+          <article class="feature">
+            <h3>شرفات على الفناء</h3>
+            <p>امتداد لغرفة المعيشة ومكان لقعدة الصبح.</p>
+          </article>
+          <article class="feature">
+            <h3>توزيع يناسب العيلة</h3>
+            <p>مساحتان بغرفتين أو ثلاث، مع فصل غرف النوم عن الاستقبال.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section conversion" id="visit" aria-labelledby="visit-title">
+      <div class="conversion-copy">
+        <h2 id="visit-title">أي مساحة أقرب لاحتياجك؟</h2>
+        <p>اختار الشقة والوقت المفضّل عشان تشوف ملخص طلب المعاينة.</p>
+      </div>
+      <form class="demo-form" data-demo="riwaq" aria-label="طلب معاينة تجريبي">
+        <fieldset>
+          <legend>المساحة السكنية</legend>
+          <div class="options">
+            <label class="option">
+              <input type="radio" name="unit" value="غرفتان · ١١٢ م²" required checked>
+              <span><strong>غرفتان</strong><small>١١٢ م² · غرفة معيشة وشرفة</small></span>
+            </label>
+            <label class="option">
+              <input type="radio" name="unit" value="ثلاث غرف · ١٤٨ م²" required>
+              <span><strong>ثلاث غرف</strong><small>١٤٨ م² · استقبال وطعام</small></span>
+            </label>
+          </div>
+        </fieldset>
+        <label class="field">
+          <span>وقت الزيارة المفضّل</span>
+          <select name="time" required>
+            <option value="" selected disabled>اختار وقت الزيارة</option>
+            <option>صباحًا</option>
+            <option>بعد الظهر</option>
+            <option>في المساء</option>
+          </select>
+        </label>
+        <div class="form-footer">
+          <button class="button" type="submit">اعرض ملخص المعاينة</button>
+          <small>محاكاة الطلب داخل الصفحة</small>
+        </div>
+        <p id="demo-result" class="result" role="status"></p>
+        <noscript>تحتاج تجربة النموذج إلى تفعيل JavaScript.</noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>تصميم وتطوير أحمد جابر</span>
+      <a href="../../index.html#landing-pages">استعرض باقي صفحات الهبوط</a>
+    </div>
+  </footer>
+</body>
+</html>

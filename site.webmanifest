@@ -1,0 +1,24 @@
+{
+  "name": "Ahmed Gaber — Media Buyer & AI Creative",
+  "short_name": "Ahmed Gaber",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090d",
+  "theme_color": "#09090d",
+  "icons": [
+    {
+      "src": "assets/brand/ahmed-gaber-portrait-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/ahmed-gaber-portrait-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
