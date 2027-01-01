@@ -169,6 +169,7 @@ const copy = {
     reelFiltersAria: 'تصفية عينات الريلز',
     reelAll: 'الكل',
     reelRealestate: 'عقارات',
+    reelHirs: 'حِرص',
     reelGezawy: 'الجيزاوي',
     reelServices: 'خدمات',
     reelAi: 'تجاري وAI',
@@ -327,6 +328,7 @@ const copy = {
     reelFiltersAria: 'Filter video reels',
     reelAll: 'All',
     reelRealestate: 'Real estate',
+    reelHirs: 'HIRS',
     reelGezawy: 'El Gezawy',
     reelServices: 'Services',
     reelAi: 'Commercial & AI',
@@ -1074,6 +1076,7 @@ function renderReelFilters() {
   const cats = [
     ['all', copy[lang].reelAll],
     ['realestate', copy[lang].reelRealestate],
+    ['hirs', copy[lang].reelHirs],
     ['gezawy', copy[lang].reelGezawy],
     ['services', copy[lang].reelServices],
     ['ai', copy[lang].reelAi]

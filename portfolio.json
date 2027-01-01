@@ -908,6 +908,314 @@
       "height": 854
     },
     {
+      "id": "invest-durrah-buraidah",
+      "category": "realestate",
+      "duration": "2:31",
+      "orientation": "portrait",
+      "title": {
+        "ar": "استثمر العقارية — مخطط دُرّة بريدة",
+        "en": "Invest Real Estate — Durrah Buraidah"
+      },
+      "src": "assets/video/invest-durrah-buraidah.mp4",
+      "poster": "assets/video/posters/invest-durrah-buraidah.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "invest-aldahi-buraidah",
+      "category": "realestate",
+      "duration": "1:08",
+      "orientation": "portrait",
+      "title": {
+        "ar": "استثمر العقارية — أراضي وفيلا حي الضاحي",
+        "en": "Invest Real Estate — Al-Dahi District Plots"
+      },
+      "src": "assets/video/invest-aldahi-buraidah.mp4",
+      "poster": "assets/video/posters/invest-aldahi-buraidah.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "velora-mall-makes-difference",
+      "category": "realestate",
+      "duration": "0:52",
+      "orientation": "portrait",
+      "title": {
+        "ar": "فيلورا مول — عنوان يصنع الفارق",
+        "en": "Velora Mall — A Landmark Address"
+      },
+      "src": "assets/video/velora-mall-makes-difference.mp4",
+      "poster": "assets/video/posters/velora-mall-makes-difference.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "velora-mall-shopping-tour",
+      "category": "realestate",
+      "duration": "0:30",
+      "orientation": "portrait",
+      "title": {
+        "ar": "فيلورا مول — جولة التسوّق والواجهات",
+        "en": "Velora Mall — Shopping Tour"
+      },
+      "src": "assets/video/velora-mall-shopping-tour.mp4",
+      "poster": "assets/video/posters/velora-mall-shopping-tour.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "lavera-compound-facades",
+      "category": "realestate",
+      "duration": "0:13",
+      "orientation": "portrait",
+      "title": {
+        "ar": "لافيرا كمبوند — الواجهات والمدخل",
+        "en": "Compound Lavera — Facades & Gate"
+      },
+      "src": "assets/video/lavera-compound-facades.mp4",
+      "poster": "assets/video/posters/lavera-compound-facades.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "lavera-mall-destination",
+      "category": "realestate",
+      "duration": "0:27",
+      "orientation": "portrait",
+      "title": {
+        "ar": "لافيرا مول — وجهتك المفضلة",
+        "en": "Lavera Mall — Your Favorite Destination"
+      },
+      "src": "assets/video/lavera-mall-destination.mp4",
+      "poster": "assets/video/posters/lavera-mall-destination.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "lavera-key-handover-reel",
+      "category": "realestate",
+      "duration": "0:25",
+      "orientation": "portrait",
+      "title": {
+        "ar": "لافيرا — وده مفتاحه",
+        "en": "Lavera — Ready for Your Key"
+      },
+      "src": "assets/video/lavera-key-handover-reel.mp4",
+      "poster": "assets/video/posters/lavera-key-handover-reel.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "qelaa-developments-smart-design",
+      "category": "realestate",
+      "duration": "0:31",
+      "orientation": "portrait",
+      "title": {
+        "ar": "قلاع للتطوير — نصمّم المساحات بذكاء",
+        "en": "Qelaa Developments — Smart Space Design"
+      },
+      "src": "assets/video/qelaa-developments-smart-design.mp4",
+      "poster": "assets/video/posters/qelaa-developments-smart-design.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-smartwatch-launch",
+      "category": "hirs",
+      "duration": "0:34",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — ساعة الأطفال الذكية وزر الطوارئ",
+        "en": "HIRS — Kids Smartwatch & SOS"
+      },
+      "src": "assets/video/hirs-smartwatch-launch.mp4",
+      "poster": "assets/video/posters/hirs-smartwatch-launch.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-arrival-alerts",
+      "category": "hirs",
+      "duration": "0:50",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — تنبيهات الوصول والمغادرة",
+        "en": "HIRS — Arrival & Departure Alerts"
+      },
+      "src": "assets/video/hirs-arrival-alerts.mp4",
+      "poster": "assets/video/posters/hirs-arrival-alerts.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-study-mode-sim",
+      "category": "hirs",
+      "duration": "0:41",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — وضع الدراسة وشريحة الاتصال",
+        "en": "HIRS — Study Mode & Built-in SIM"
+      },
+      "src": "assets/video/hirs-study-mode-sim.mp4",
+      "poster": "assets/video/posters/hirs-study-mode-sim.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-solution-warranty",
+      "category": "hirs",
+      "duration": "0:30",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — إنترنت وضمان سنة كاملة",
+        "en": "HIRS — 1-Year Internet & Warranty"
+      },
+      "src": "assets/video/hirs-solution-warranty.mp4",
+      "poster": "assets/video/posters/hirs-solution-warranty.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-child-day-3d",
+      "category": "hirs",
+      "duration": "0:34",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — يوم الطفل وبندق (3D)",
+        "en": "HIRS — Child's Day Story (3D)"
+      },
+      "src": "assets/video/hirs-child-day-3d.mp4",
+      "poster": "assets/video/posters/hirs-child-day-3d.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-price-comparison",
+      "category": "hirs",
+      "duration": "0:27",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — حسبة السعر (359 ريال)",
+        "en": "HIRS — Value Breakdown (SAR 359)"
+      },
+      "src": "assets/video/hirs-price-comparison.mp4",
+      "poster": "assets/video/posters/hirs-price-comparison.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-unboxing-ready-sim",
+      "category": "hirs",
+      "duration": "0:17",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — فتح العلبة وشريحة جاهزة",
+        "en": "HIRS — Unboxing & Ready SIM"
+      },
+      "src": "assets/video/hirs-unboxing-ready-sim.mp4",
+      "poster": "assets/video/posters/hirs-unboxing-ready-sim.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-vacation-travel",
+      "category": "hirs",
+      "duration": "0:28",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — الإجازة والسفر",
+        "en": "HIRS — Vacation & Travel Safety"
+      },
+      "src": "assets/video/hirs-vacation-travel.mp4",
+      "poster": "assets/video/posters/hirs-vacation-travel.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-phone-or-watch",
+      "category": "hirs",
+      "duration": "0:24",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — جوال ولا ساعة؟",
+        "en": "HIRS — Phone or Smartwatch?"
+      },
+      "src": "assets/video/hirs-phone-or-watch.mp4",
+      "poster": "assets/video/posters/hirs-phone-or-watch.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-kids-freedom-3d",
+      "category": "hirs",
+      "duration": "0:26",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — عطِه حريته وخلك مطمئن (3D)",
+        "en": "HIRS — Freedom & Peace of Mind (3D)"
+      },
+      "src": "assets/video/hirs-kids-freedom-3d.mp4",
+      "poster": "assets/video/posters/hirs-kids-freedom-3d.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-app-emergency-setup",
+      "category": "hirs",
+      "duration": "0:37",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — تنبيه الطوارئ وإعداد التطبيق",
+        "en": "HIRS — Emergency Alert & App Setup"
+      },
+      "src": "assets/video/hirs-app-emergency-setup.mp4",
+      "poster": "assets/video/posters/hirs-app-emergency-setup.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-voice-messages-safety",
+      "category": "hirs",
+      "duration": "0:28",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — رسائل صوتية وطمأنينة",
+        "en": "HIRS — Voice Messages & Safety"
+      },
+      "src": "assets/video/hirs-voice-messages-safety.mp4",
+      "poster": "assets/video/posters/hirs-voice-messages-safety.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-live-tracking-sos",
+      "category": "hirs",
+      "duration": "0:22",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — تتبّع مباشر وطوارئ فورية",
+        "en": "HIRS — Live Tracking & Instant SOS"
+      },
+      "src": "assets/video/hirs-live-tracking-sos.mp4",
+      "poster": "assets/video/posters/hirs-live-tracking-sos.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "hirs-roadtrip-internet",
+      "category": "hirs",
+      "duration": "0:44",
+      "orientation": "portrait",
+      "title": {
+        "ar": "حِرص — رحلة الإجازة وإنترنت السنة",
+        "en": "HIRS — Road Trip & Annual Internet"
+      },
+      "src": "assets/video/hirs-roadtrip-internet.mp4",
+      "poster": "assets/video/posters/hirs-roadtrip-internet.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
       "id": "gezawy-final-ad",
       "category": "gezawy",
       "duration": "0:40",
@@ -978,6 +1286,34 @@
       "height": 732
     },
     {
+      "id": "doctor-plus-services-overview",
+      "category": "services",
+      "duration": "0:41",
+      "orientation": "portrait",
+      "title": {
+        "ar": "دكتور بلس — نظرة شاملة على الخدمات",
+        "en": "Doctor Plus — Services Overview"
+      },
+      "src": "assets/video/doctor-plus-services-overview.mp4",
+      "poster": "assets/video/posters/doctor-plus-services-overview.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "saydaliati-delivery-reel",
+      "category": "services",
+      "duration": "0:15",
+      "orientation": "portrait",
+      "title": {
+        "ar": "صيدليتي — توصيل قريب منك",
+        "en": "Saydaliati — Fast Local Delivery"
+      },
+      "src": "assets/video/saydaliati-delivery-reel.mp4",
+      "poster": "assets/video/posters/saydaliati-delivery-reel.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
       "id": "truffle-burger-product-reel",
       "category": "ai",
       "duration": "0:10",
@@ -1018,6 +1354,62 @@
       "poster": "assets/video/posters/engineering-survey-to-facade.webp",
       "width": 412,
       "height": 732
+    },
+    {
+      "id": "qelaa-2027",
+      "category": "ai",
+      "duration": "0:35",
+      "orientation": "portrait",
+      "title": {
+        "ar": "قلاع الهندسة — حصاد 2026 ورؤية 2027",
+        "en": "Qelaa Engineering — 2026 Recap & 2027 Vision"
+      },
+      "src": "assets/video/qelaa-2027.mp4",
+      "poster": "assets/video/posters/qelaa-2027.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "qelaa-plan-to-site",
+      "category": "ai",
+      "duration": "0:36",
+      "orientation": "portrait",
+      "title": {
+        "ar": "قلاع الهندسة — من المخطط إلى الواقع",
+        "en": "Qelaa Engineering — From Plan to Site"
+      },
+      "src": "assets/video/qelaa-plan-to-site.mp4",
+      "poster": "assets/video/posters/qelaa-plan-to-site.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "qelaa-engineering-hotel",
+      "category": "ai",
+      "duration": "0:28",
+      "orientation": "portrait",
+      "title": {
+        "ar": "قلاع الهندسة — تصميم فندقي متكامل",
+        "en": "Qelaa Engineering — Hotel Design & Licensing"
+      },
+      "src": "assets/video/qelaa-engineering-hotel.mp4",
+      "poster": "assets/video/posters/qelaa-engineering-hotel.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "rapid-construction-pov-ai",
+      "category": "ai",
+      "duration": "0:10",
+      "orientation": "portrait",
+      "title": {
+        "ar": "إنشاءات — بناء سريع بمنظور أول (AI)",
+        "en": "Construction — Rapid Build POV (AI)"
+      },
+      "src": "assets/video/rapid-construction-pov-ai.mp4",
+      "poster": "assets/video/posters/rapid-construction-pov-ai.webp",
+      "width": 360,
+      "height": 640
     }
   ],
   "publishedPosts": [
