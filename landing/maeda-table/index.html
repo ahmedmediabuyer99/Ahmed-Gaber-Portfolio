@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="مائدة، نموذج صفحة حجز مطعم بتجربة اختيار اليوم والموعد وعدد الضيوف.">
+  <meta name="theme-color" content="#132823">
+  <title>مائدة | نموذج صفحة حجز مطعم</title>
+  <link rel="icon" href="../../assets/brand/ahmed-mark.png">
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../demo.css?v=20261115-02">
+  <script src="../demo.js?v=20261115-02" defer></script>
+</head>
+<body class="maeda">
+  <div class="demo-bar">
+    <div class="wrap">
+      <span>مطعم تصوّري · تجربة حجز</span>
+      <a href="../../index.html#landing-pages">العودة للبورتفوليو</a>
+    </div>
+  </div>
+  <header class="wrap nav" id="top">
+    <a class="brand" href="#top">مائدة</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a class="nav-link" href="#menu">من القائمة</a>
+      <a class="button small" href="#reserve">اختار موعدك</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">أطباق شرقية للمشاركة</p>
+        <h1 id="hero-title">المسا يحلى<br><em>حول مائدة.</em></h1>
+        <p>اطلب أطباق للوسط، واقضِ وقتك على مهل. اختار موعد العشاء وعدد الضيوف في تجربة الحجز.</p>
+        <div class="hero-actions">
+          <a class="button" href="#reserve">جهّز حجز طاولتك</a>
+          <a class="button outline" href="#menu">شوف القائمة</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="../../assets/landing-pages/maeda-table-hero.webp" alt="طاولة عشاء بإضاءة دافئة وأطباق شرقية للمشاركة" width="1240" height="992" fetchpriority="high">
+      </figure>
+    </section>
+    <section class="section band" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="menu-title">على المائدة</h2>
+          <p>اقتراحات لعشاء تبدأه بأطباق خفيفة وتختمه بحاجة حلوة.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <h3>قبل العشاء</h3>
+            <p>حمص بزيت الزيتون، وسلطة أعشاب مع خبز دافئ.</p>
+          </article>
+          <article class="feature">
+            <h3>للوسط</h3>
+            <p>لحم مشوي بتتبيلة شرقية وخضار الموسم.</p>
+          </article>
+          <article class="feature">
+            <h3>آخر لقمة</h3>
+            <p>مهلبية بالفستق وماء الورد مع قهوة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section conversion" id="reserve" aria-labelledby="reserve-title">
+      <div class="conversion-copy">
+        <h2 id="reserve-title">إمتى تحب تيجي؟</h2>
+        <p>اختار اليوم والوقت وعدد الضيوف عشان تراجع تفاصيل الحجز التجريبي.</p>
+      </div>
+      <form class="demo-form" data-demo="maeda" aria-label="نموذج حجز طاولة تجريبي">
+        <div class="fields">
+          <label class="field">
+            <span>اليوم</span>
+            <input type="date" name="visit" required>
+          </label>
+          <label class="field">
+            <span>عدد الضيوف</span>
+            <select name="guests">
+              <option value="ضيفان">٢</option>
+              <option value="٣ ضيوف">٣</option>
+              <option value="٤ ضيوف">٤</option>
+              <option value="٥ ضيوف">٥</option>
+              <option value="٦ ضيوف">٦</option>
+            </select>
+          </label>
+        </div>
+        <fieldset>
+          <legend>وقت العشاء</legend>
+          <div class="options three">
+            <label class="option"><input type="radio" name="slot" value="٦:٣٠ مساءً" required checked><strong>٦:٣٠ م</strong></label>
+            <label class="option"><input type="radio" name="slot" value="٨:٠٠ مساءً" required><strong>٨:٠٠ م</strong></label>
+            <label class="option"><input type="radio" name="slot" value="٩:٣٠ مساءً" required><strong>٩:٣٠ م</strong></label>
+          </div>
+        </fieldset>
+        <div class="form-footer">
+          <button class="button" type="submit">اعرض ملخص الحجز</button>
+          <small>معاينة داخل الصفحة</small>
+        </div>
+        <p id="demo-result" class="result" role="status"></p>
+        <noscript>تحتاج تجربة النموذج إلى تفعيل JavaScript.</noscript>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>تصميم وتطوير أحمد جابر</span>
+      <a href="../../index.html#landing-pages">استعرض باقي صفحات الهبوط</a>
+    </div>
+  </footer>
+</body>
+</html>

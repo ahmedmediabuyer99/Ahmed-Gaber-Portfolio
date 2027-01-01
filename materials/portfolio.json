@@ -1,0 +1,720 @@
+{
+  "profile": {
+    "name": {
+      "ar": "أحمد جابر",
+      "en": "Ahmed Gaber"
+    },
+    "brand": "AHMED GABER",
+    "role": "Media Buyer",
+    "base": {
+      "ar": "أسيوط، مصر",
+      "en": "Assiut, Egypt"
+    },
+    "markets": {
+      "ar": "مصر والسعودية والإمارات والكويت",
+      "en": "Egypt, Saudi Arabia, the UAE and Kuwait"
+    },
+    "intro": {
+      "ar": "أدير حملات الإعلانات في مصر والخليج. أختبر الرسالة وصفحة الهبوط، وأتابع مع فريق المبيعات ما يحدث بعد أول تواصل.",
+      "en": "I manage paid campaigns across Egypt and the Gulf. I test ad copy and landing pages, then work with sales teams to see what happens after the first enquiry."
+    },
+    "about": {
+      "ar": "لديّ أكثر من أربع سنوات في التسويق الرقمي. في العقارات أتابع المسار من أول رسالة إلى المعاينة. وفي المتاجر أبدأ بتكلفة الطلب المؤكد، وأراجع أين يتوقف المشتري قبل إتمامه.",
+      "en": "I have over four years of experience in digital marketing. In real estate, I follow enquiries through to viewings. For online stores, I focus on cost per confirmed order and where shoppers drop out."
+    },
+    "portrait": {
+      "src": "assets/images/ahmed-gaber.jpeg",
+      "width": 1047,
+      "height": 809,
+      "alt": {
+        "ar": "أحمد جابر، متخصص في إدارة الإعلانات",
+        "en": "Ahmed Gaber, media buyer"
+      }
+    },
+    "platforms": [
+      "Meta Ads",
+      "Google Ads",
+      "Snapchat Ads",
+      "TikTok Ads"
+    ],
+    "contact": {
+      "whatsapp": "https://wa.me/201020969108",
+      "email": "ahmedmediabuyer99@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/ahmed-gaber-mediabuyer/"
+    },
+    "downloads": {
+      "ar": "assets/pdf/Ahmed-Gaber-Media-Buyer-Portfolio-AR.pdf",
+      "en": "assets/pdf/Ahmed-Gaber-Media-Buyer-Portfolio-EN.pdf"
+    }
+  },
+  "metaSpend": {
+    "currency": "EGP",
+    "period": [
+      "2023-11-08",
+      "2026-12-08"
+    ],
+    "accountCount": 4,
+    "amount": 173655.52,
+    "scope": {
+      "ar": "أربعة حسابات ميتا مقوّمة بالجنيه المصري. يشمل الإنفاق المسجّل للحملات المحذوفة.",
+      "en": "Four EGP-denominated Meta accounts, including reported spend on deleted campaigns."
+    }
+  },
+  "cases": [
+    {
+      "id": "qelaa-45",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-11-08",
+        "2026-12-07"
+      ],
+      "title": {
+        "ar": "قلاع • محلات ومكاتب قطعة 45",
+        "en": "Qelaa • Plot 45 retail and offices"
+      },
+      "question": {
+        "ar": "هل يفضّل المشتري أن يترك بياناته أم يسأل مباشرة؟",
+        "en": "Do buyers prefer a callback or an immediate conversation?"
+      },
+      "role": {
+        "ar": "أدرت مسارين للاستفسار عن وحدات أسيوط الجديدة. تتبّعت استمارات ميتا ومحادثات واتساب كلًّا على حدة.",
+        "en": "I managed two enquiry routes in New Assiut and tracked Meta form leads separately from WhatsApp conversations."
+      },
+      "result": {
+        "ar": "سجّل النموذج 96 طلب تواصل بتكلفة 110.08 جنيه للطلب. وبدأت 34 محادثة واتساب بتكلفة 68.14 جنيه للمحادثة.",
+        "en": "Meta forms generated 96 leads at EGP 110.08 each. WhatsApp generated 34 conversation starts at EGP 68.14 each."
+      },
+      "recommendation": {
+        "ar": "قد يستخدم المشتري المسارين. أقترح إزالة التكرار داخل نظام المبيعات ومقارنة تكلفة المعاينة التي حضرها المشتري في كل مسار قبل توزيع الميزانية.",
+        "en": "A buyer may use both routes. I would deduplicate enquiries in the CRM and compare cost per attended viewing before reallocating spend."
+      },
+      "source": {
+        "ar": "مدير إعلانات ميتا، إسناد 7 أيام بعد النقر أو يوم بعد المشاهدة. ملف الأعمال ص 4.",
+        "en": "Meta Ads Manager, 7-day click or 1-day view. Portfolio p. 4."
+      },
+      "data": {
+        "currency": "EGP",
+        "form": {
+          "leads": 96,
+          "spend": 10567.73,
+          "cpl": 110.08
+        },
+        "whatsapp": {
+          "chatStarts": 34,
+          "spend": 2316.77,
+          "costPerChat": 68.14
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/qelaa-45.webp",
+          "width": 720,
+          "height": 900,
+          "alt": {
+            "ar": "إعلان محلات ومكاتب قطعة 45",
+            "en": "Plot 45 retail and office creative"
+          }
+        }
+      ],
+      "creativeUrl": "https://www.facebook.com/122275222310131040/posts/122280492158131040"
+    },
+    {
+      "id": "el-gezawy",
+      "client": "El Gezawy",
+      "sector": "consumer",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "title": {
+        "ar": "الجيزاوي • صاحب القعدة",
+        "en": "El Gezawy • A snack to share"
+      },
+      "question": {
+        "ar": "أي حملة تستحق زيادة الميزانية؟",
+        "en": "Which campaign should get more budget?"
+      },
+      "role": {
+        "ar": "ربطت المنتج بمشاهدة المباراة وقعدة الأصحاب. تابعت حجم المحادثات وتكلفتها في ثلاث حملات تفاعل على ميتا.",
+        "en": "I built the ads around matches and gatherings with friends, then compared chat volume and cost across three Meta engagement campaigns."
+      },
+      "result": {
+        "ar": "بدأت 2,121 محادثة بإنفاق 9,059.37 جنيه. متوسط التكلفة 4.27 جنيه للمحادثة. جلبت الحملة الثالثة 73% من المحادثات، وحققت الأولى أقل تكلفة.",
+        "en": "The campaigns generated 2,121 chat starts on EGP 9,059.37 in spend, averaging EGP 4.27 per chat. Campaign 3 drove 73% of chats. Campaign 1 had the lowest cost."
+      },
+      "recommendation": {
+        "ar": "أقترح توسيع اختبار رسالة الحملة الأولى تدريجيًا ومقارنة نسبة الاستفسارات الجادة بالحملة الثالثة. قد يبدأ الشخص أكثر من محادثة.",
+        "en": "I would test the first message at higher spend and compare its qualified enquiry rate with campaign 3. One person can start several chats."
+      },
+      "source": {
+        "ar": "تقرير شهر أكتوبر للحملات الثلاث، ص 7. اللقطة المرفقة تخص حملة واحدة فقط.",
+        "en": "October report for the three campaigns, p. 7. The screenshot covers one campaign only."
+      },
+      "data": {
+        "currency": "EGP",
+        "rows": [
+          {
+            "campaign": 1,
+            "chatStarts": 224,
+            "spend": 541.91,
+            "costPerChat": 2.42
+          },
+          {
+            "campaign": 2,
+            "chatStarts": 349,
+            "spend": 1684.93,
+            "costPerChat": 4.83
+          },
+          {
+            "campaign": 3,
+            "chatStarts": 1548,
+            "spend": 6832.53,
+            "costPerChat": 4.41
+          }
+        ],
+        "totals": {
+          "chatStarts": 2121,
+          "spend": 9059.37,
+          "costPerChat": 4.27
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/el-gezawy.jpg",
+          "width": 1024,
+          "height": 1024,
+          "alt": {
+            "ar": "تصميم صاحب القعدة للجيزاوي",
+            "en": "El Gezawy snack ad"
+          }
+        },
+        {
+          "src": "assets/images/el-gezawy-proof.png",
+          "width": 1066,
+          "height": 751,
+          "alt": {
+            "ar": "لقطة لحملة واحدة تعرض 224 بداية محادثة",
+            "en": "One campaign showing 224 chat starts"
+          }
+        }
+      ],
+      "creativeUrl": "https://facebook.com/p/1413254685194313_122117991921494860"
+    },
+    {
+      "id": "al-ammar",
+      "client": "AL Ammar Marble",
+      "sector": "materials",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2022-01-22",
+        "2025-02-22"
+      ],
+      "title": {
+        "ar": "العمار للرخام • تكلفة الاستفسار",
+        "en": "AL Ammar Marble • Cost per conversation"
+      },
+      "question": {
+        "ar": "هل كانت الحملة الأكبر حجمًا أقل تكلفة للمحادثة؟",
+        "en": "Did the higher-volume campaign also cost less per conversation?"
+      },
+      "role": {
+        "ar": "قارنت حملتين من تقرير الحساب باستخدام نفس المقياس، وهو بدء محادثة. وفصلت نتيجة الحملة عن إجمالي الحساب.",
+        "en": "I compared two campaigns using the same outcome, a conversation start, and kept campaign results separate from account totals."
+      },
+      "result": {
+        "ar": "بدأت 390 محادثة عبر حملة Sales 2May بمتوسط 6.19 ريال، مقابل 131 محادثة عبر حملة Gun-10 Sales بمتوسط 7.81 ريال.",
+        "en": "Sales 2May recorded 390 chat starts at SAR 6.19 each. Gun-10 Sales recorded 131 at SAR 7.81 each."
+      },
+      "recommendation": {
+        "ar": "أقترح تتبّع طلبات عروض الأسعار الناتجة عن كل محادثة. اسم الحملة وحده لا يثبت إتمام بيع.",
+        "en": "I would track which enquiries lead to quote requests. The word “Sales” in a campaign name does not verify a purchase."
+      },
+      "source": {
+        "ar": "تقرير العمار في ميتا. التاريخ يخص نطاق التقرير للحساب، ولكل حملة جدولها. صف المجموعة يكرر نتيجة الحملة.",
+        "en": "AL Ammar Meta report. Dates describe the account reporting window. Each campaign ran on its own schedule. Ad set rows repeat campaign results."
+      },
+      "data": {
+        "currency": "SAR",
+        "periodScope": "account_report",
+        "rows": [
+          {
+            "campaign": "Sales 2May",
+            "chatStarts": 390,
+            "costPerChat": 6.19,
+            "impressions": 414537
+          },
+          {
+            "campaign": "Gun-10 Sales",
+            "chatStarts": 131,
+            "costPerChat": 7.81,
+            "impressions": 146975
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/ammar-proof.webp",
+          "width": 799,
+          "height": 171,
+          "alt": {
+            "ar": "جدول الحملات والمجموعات الإعلانية في تقرير العمار",
+            "en": "Campaign and ad set rows from the AL Ammar report"
+          }
+        }
+      ],
+      "creativeUrl": null
+    },
+    {
+      "id": "qelaa-8",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-11-01",
+        "2026-11-22"
+      ],
+      "title": {
+        "ar": "قلاع • محلات قطعة 8",
+        "en": "Qelaa • Plot 8 retail units"
+      },
+      "question": {
+        "ar": "كيف نعرف إن كانت خطة السداد مناسبة للمشتري؟",
+        "en": "How can the sales team assess whether a payment plan fits a buyer?"
+      },
+      "role": {
+        "ar": "حددت شرائح الجمهور وصممت أسئلة نموذج الاهتمام بمحلات أسيوط الجديدة.",
+        "en": "I defined audience segments and designed the enquiry form for retail properties in New Assiut."
+      },
+      "result": {
+        "ar": "استقبل النموذج 24 تسجيلًا بإنفاق 4,279.15 جنيه وتكلفة 178.30 جنيه للتسجيل.",
+        "en": "The form generated 24 leads on EGP 4,279.15 in spend at EGP 178.30 per lead."
+      },
+      "recommendation": {
+        "ar": "أقترح تسجيل مدة التقسيط المناسبة في المتابعة وربطها بحضور المعاينة. لا يمكن استنتاج عدد الحجوزات من الاستمارات.",
+        "en": "I would record each lead’s preferred payment term and whether they attended a viewing. The report measures form submissions only."
+      },
+      "source": {
+        "ar": "لقطة مدير إعلانات ميتا، ص 5.",
+        "en": "Meta Ads Manager screenshot, p. 5."
+      },
+      "data": {
+        "currency": "EGP",
+        "leads": 24,
+        "spend": 4279.15,
+        "cpl": 178.3
+      },
+      "images": [
+        {
+          "src": "assets/images/qelaa-8-proof.png",
+          "width": 1352,
+          "height": 761,
+          "alt": {
+            "ar": "تقرير ميتا يعرض 24 تسجيلًا لقطعة 8",
+            "en": "Meta report showing 24 form leads for Plot 8"
+          }
+        }
+      ],
+      "creativeUrl": null
+    },
+    {
+      "id": "doctor-plus",
+      "client": "Doctor Plus",
+      "sector": "services",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "title": {
+        "ar": "دكتور بلس • خدمات الممارسين الصحيين",
+        "en": "Doctor Plus • Professional services"
+      },
+      "question": {
+        "ar": "هل تكفي محادثتان للحكم على حملة هدفها المبيعات؟",
+        "en": "Can two conversations tell us how a sales campaign performed?"
+      },
+      "role": {
+        "ar": "فصلت رسائل تجديد التسجيل المهني عن التدريب، وأعددت خطة إعلانات الفيديو وتابعت الحملات الموجهة للسوق السعودي.",
+        "en": "I separated professional registration renewal from training in the creative plan and monitored campaigns targeting Saudi Arabia."
+      },
+      "result": {
+        "ar": "سجّلت ثلاث حملات 19 بداية محادثة بإنفاق 3,206.48 جنيه مصري. استهلكت حملة واحدة 63.1% من الإنفاق وسجّلت محادثتين.",
+        "en": "The three campaigns recorded 19 chat starts on EGP 3,206.48 in spend. One campaign accounted for 63.1% of spend and recorded two chat starts."
+      },
+      "recommendation": {
+        "ar": "كان هدف تلك الحملة المبيعات. أراجع الطلبات المدفوعة وسلامة التتبع قبل الحكم على الميزانية.",
+        "en": "That campaign optimised for sales. I would check paid orders and conversion tracking before changing its budget."
+      },
+      "source": {
+        "ar": "تقرير ميتا، ص 8. العملة جنيه مصري رغم أن السوق سعودي. أهداف الحملات مختلفة.",
+        "en": "Meta report, p. 8. The account uses EGP for the Saudi market. Campaign objectives differ."
+      },
+      "data": {
+        "currency": "EGP",
+        "market": "SA",
+        "rows": [
+          {
+            "campaign": "Doctor Plus",
+            "objective": "sales",
+            "chatStarts": 10,
+            "spend": 694.77
+          },
+          {
+            "campaign": "Doctor Plus 1",
+            "objective": "sales",
+            "chatStarts": 2,
+            "spend": 2023.28
+          },
+          {
+            "campaign": "Doctor Plus 3",
+            "objective": "engagement",
+            "chatStarts": 7,
+            "spend": 488.43
+          }
+        ],
+        "totals": {
+          "spend": 3206.48,
+          "chatStarts": 19
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/doctor-plus.jpg",
+          "width": 900,
+          "height": 1600,
+          "alt": {
+            "ar": "إعلان دكتور بلس لخدمات الممارسين",
+            "en": "Doctor Plus professional services ad"
+          }
+        },
+        {
+          "src": "assets/images/doctor-plus-training.jpg",
+          "width": 941,
+          "height": 1672,
+          "alt": {
+            "ar": "نموذج ثانٍ من إعلانات دكتور بلس",
+            "en": "Second Doctor Plus ad"
+          }
+        }
+      ],
+      "creativeUrl": "https://facebook.com/p/1346903785174430_122114255589492479"
+    },
+    {
+      "id": "qelaa-messages",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Business Suite",
+      "period": [
+        "2026-11-01",
+        "2026-11-27",
+        "2026-12-01",
+        "2026-12-27"
+      ],
+      "title": {
+        "ar": "قلاع • مصادر الاستفسارات",
+        "en": "Qelaa • Where enquiries came from"
+      },
+      "question": {
+        "ar": "ماذا حدث للرسائل حين تراجعت مشاهدات الإعلانات؟",
+        "en": "What happened to enquiries when ad views fell?"
+      },
+      "role": {
+        "ar": "خلال إدارتي للحساب في ديسمبر، فصلت مصادر المشاهدات عن مصادر الرسائل وقارنت أول 27 يومًا من كل شهر.",
+        "en": "While managing the account in December, I separated views from messaging contacts and compared the first 27 days of each month."
+      },
+      "result": {
+        "ar": "تراجعت مشاهدات الإعلانات بنسبة 9.5%، وارتفع عدد جهات الاتصال عبر الإعلانات من 106 إلى 341. جاءت 341 من أصل 360 جهة اتصال في ديسمبر من الإعلانات.",
+        "en": "Ad views fell 9.5% while contacts from ads increased from 106 to 341. Ads accounted for 341 of the 360 messaging contacts in December."
+      },
+      "recommendation": {
+        "ar": "أقترح فصل أسئلة التوظيف عن طلبات شراء الوحدات قبل قياس جودة الاستفسارات. لا يوضح التقرير تكلفة الاكتساب.",
+        "en": "I would separate job applications from property enquiries before evaluating lead quality. Acquisition cost is unavailable."
+      },
+      "source": {
+        "ar": "تقرير صفحة فيسبوك، ص 6. يوم 27 ديسمبر كان لا يزال جاريًا عند استخراج التقرير.",
+        "en": "Facebook page report, p. 6. The report was captured before 27 December ended."
+      },
+      "data": {
+        "novemberPaidContacts": 106,
+        "decemberPaidContacts": 341,
+        "decemberTotalContacts": 360,
+        "adViewChangePct": -9.5,
+        "netIncrease": 235
+      },
+      "images": [],
+      "creativeUrl": null
+    },
+    {
+      "id": "saleh-alrashed",
+      "client": "Saleh Alrashed",
+      "sector": "ecommerce",
+      "type": {
+        "ar": "عمل إبداعي واختبار مقترح",
+        "en": "Creative work and proposed test"
+      },
+      "platform": null,
+      "period": null,
+      "title": {
+        "ar": "صالح الرشيد • من الإعلان إلى المنتج",
+        "en": "Saleh Alrashed • Product discovery"
+      },
+      "question": {
+        "ar": "أين يهبط الزائر بعد إعلان منتج واحد؟",
+        "en": "Where should a single-product ad send a shopper?"
+      },
+      "role": {
+        "ar": "صمّمت واجهتين للمتجر وكيّفت موضع المنتج وزر التسوق للموبايل والكمبيوتر.",
+        "en": "I designed desktop and mobile storefront layouts, adjusting placement of the product and purchase button for each screen."
+      },
+      "result": {
+        "ar": "تشمل الأعمال تصميمات لـ33 قسمًا و5 لافتات خدمات.",
+        "en": "The work includes designs for 33 categories and five service banners."
+      },
+      "recommendation": {
+        "ar": "أقترح توجيه زوار الإعلان نفسه إلى صفحة «رشة صالح» أو إلى صفحة القسم ومقارنة تكلفة الطلب المؤكد مع ثبات الجمهور والعرض.",
+        "en": "I would split traffic from one ad between the Rashat Saleh product page and its category page and compare cost per confirmed order, holding audience and offer constant."
+      },
+      "source": {
+        "ar": "أعمال تصميم المتجر، ص 9. الاختبار مقترح.",
+        "en": "Storefront work, p. 9. The test is proposed."
+      },
+      "data": {
+        "categoryDesigns": 33,
+        "serviceBanners": 5
+      },
+      "images": [
+        {
+          "src": "assets/images/saleh-desktop.webp",
+          "width": 1500,
+          "height": 844,
+          "alt": {
+            "ar": "واجهة صالح الرشيد للكمبيوتر",
+            "en": "Desktop storefront banner"
+          }
+        },
+        {
+          "src": "assets/images/saleh-mobile.webp",
+          "width": 428,
+          "height": 415,
+          "alt": {
+            "ar": "واجهة صالح الرشيد للموبايل",
+            "en": "Mobile storefront banner"
+          }
+        },
+        {
+          "src": "assets/images/saleh-flow.webp",
+          "width": 1500,
+          "height": 1098,
+          "alt": {
+            "ar": "تصور مسار طلب رشة صالح",
+            "en": "Proposed purchase flow for Rashat Saleh"
+          }
+        }
+      ],
+      "creativeUrl": null
+    },
+    {
+      "id": "dalil",
+      "client": "Dalil Store",
+      "sector": "ecommerce",
+      "type": {
+        "ar": "عمل إبداعي واختبار مقترح",
+        "en": "Creative work and proposed test"
+      },
+      "platform": null,
+      "period": null,
+      "title": {
+        "ar": "متجر دليل • إعلانات باقات الإنترنت",
+        "en": "Dalil Store • Internet plan ads"
+      },
+      "question": {
+        "ar": "هل يستجيب اللاعب لوصف الباقة أم للموقف الذي يعيشه؟",
+        "en": "Do gamers respond to plan details or a familiar gaming moment?"
+      },
+      "role": {
+        "ar": "أعددت تصميمين للسوق السعودي. أحدهما يبرز ثبات الاتصال، والآخر يصوّر تجربة اللعب.",
+        "en": "I created two concepts for Saudi audiences. One focuses on a stable connection and the other shows a gamer in action."
+      },
+      "result": {
+        "ar": "يختلف السعر والباقة بين التصميمين. تعرض الصور اتجاهين إبداعيين وأسعار وقت التصميم.",
+        "en": "The two executions show different plans and historical prices. They illustrate two creative directions."
+      },
+      "recommendation": {
+        "ar": "أقترح تثبيت الباقة والسعر والصورة وتغيير العنوان وحده، ثم قياس تكلفة الاشتراك المؤكد.",
+        "en": "I would keep the plan, price and image identical, vary only the headline and compare cost per confirmed subscription."
+      },
+      "source": {
+        "ar": "تصميمات متجر دليل، ص 10. لا توجد بيانات مبيعات منسوبة.",
+        "en": "Dalil creative samples, p. 10. No attributed sales data."
+      },
+      "data": {},
+      "images": [
+        {
+          "src": "assets/images/dalil-plan.jpg",
+          "width": 768,
+          "height": 1024,
+          "alt": {
+            "ar": "إعلان دليل عن استقرار الاتصال",
+            "en": "Dalil plan ad focused on reliability"
+          }
+        },
+        {
+          "src": "assets/images/dalil-gaming.jpg",
+          "width": 768,
+          "height": 768,
+          "alt": {
+            "ar": "إعلان باقة يستهدف اللاعبين",
+            "en": "Gaming-led internet plan creative"
+          }
+        }
+      ],
+      "creativeUrl": null
+    }
+  ],
+  "creatives": [
+    {
+      "id": "velora",
+      "title": {
+        "ar": "فيلورا مول",
+        "en": "Velora Mall"
+      },
+      "description": {
+        "ar": "جولة تبدأ من الشارع لتوضيح تجربة الوصول للمول.",
+        "en": "A street-level tour shows how shoppers approach the mall."
+      },
+      "url": "https://www.facebook.com/reel/3017607178589991/",
+      "poster": {
+        "src": "assets/images/velora.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل فيلورا مول",
+          "en": "Velora Mall reel cover"
+        }
+      }
+    },
+    {
+      "id": "gezawy-reel",
+      "title": {
+        "ar": "الجيزاوي",
+        "en": "El Gezawy"
+      },
+      "description": {
+        "ar": "لحظة تجمع الأصدقاء تعطي المنتج دورًا في القصة.",
+        "en": "A gathering gives the product a role in the story."
+      },
+      "url": "https://www.facebook.com/reel/1952108429100471/",
+      "poster": {
+        "src": "assets/images/gezawy-reel.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل الجيزاوي",
+          "en": "El Gezawy reel cover"
+        }
+      }
+    },
+    {
+      "id": "qelaa-reel",
+      "title": {
+        "ar": "قطعة 45",
+        "en": "Plot 45"
+      },
+      "description": {
+        "ar": "يجيب المقدم عن أسئلة المشتري حول المحلات.",
+        "en": "A presenter answers questions about available shops."
+      },
+      "url": "https://www.facebook.com/reel/2138675100123680/",
+      "poster": {
+        "src": "assets/images/qelaa-reel.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل قطعة 45",
+          "en": "Plot 45 reel cover"
+        }
+      }
+    }
+  ],
+  "demos": [
+    {
+      "id": "riwaq",
+      "title": {
+        "ar": "رِواق",
+        "en": "Riwaq"
+      },
+      "instruction": {
+        "ar": "اختر المساحة وموعد المعاينة ثم راجع الملخص.",
+        "en": "Select a unit size and viewing time, then review the summary."
+      },
+      "language": "ar",
+      "url": "assets/demos/riwaq.html",
+      "poster": {
+        "src": "assets/images/riwaq-preview.jpg",
+        "width": 1180,
+        "height": 850,
+        "alt": {
+          "ar": "معاينة صفحة رِواق",
+          "en": "Riwaq page preview"
+        }
+      },
+      "proposedEvents": [
+        "ViewContent",
+        "Lead"
+      ]
+    },
+    {
+      "id": "hail",
+      "title": {
+        "ar": "دار الهيل",
+        "en": "Dar Al Hail"
+      },
+      "instruction": {
+        "ar": "غيّر حجم العبوة وعددها وراجع قيمة السلة.",
+        "en": "Change the pack size and quantity to see the cart total."
+      },
+      "language": "ar",
+      "url": "assets/demos/hail.html",
+      "poster": {
+        "src": "assets/images/hail-preview.jpg",
+        "width": 1180,
+        "height": 850,
+        "alt": {
+          "ar": "معاينة صفحة دار الهيل",
+          "en": "Dar Al Hail page preview"
+        }
+      },
+      "proposedEvents": [
+        "AddToCart",
+        "Purchase"
+      ]
+    }
+  ]
+}

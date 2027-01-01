@@ -1,0 +1,1324 @@
+{
+  "profile": {
+    "name": {
+      "ar": "أحمد جابر",
+      "en": "Ahmed Gaber"
+    },
+    "brand": "AHMED GABER",
+    "role": "Media Buyer",
+    "base": {
+      "ar": "أسيوط، مصر",
+      "en": "Assiut, Egypt"
+    },
+    "markets": {
+      "ar": "مصر والسعودية والإمارات والكويت",
+      "en": "Egypt, Saudi Arabia, the UAE and Kuwait"
+    },
+    "intro": {
+      "ar": "أدير حملات الإعلانات في مصر والخليج. أختبر الرسالة وصفحة الهبوط، وأتابع مع فريق المبيعات ما يحدث بعد أول تواصل.",
+      "en": "I manage paid campaigns across Egypt and the Gulf. I test ad copy and landing pages, then work with sales teams to see what happens after the first enquiry."
+    },
+    "about": {
+      "ar": "لديّ أكثر من أربع سنوات في التسويق الرقمي. في العقارات أتابع المسار من أول رسالة إلى المعاينة. وفي المتاجر أبدأ بتكلفة الطلب المؤكد، وأراجع أين يتوقف المشتري قبل إتمامه.",
+      "en": "I have over four years of experience in digital marketing. In real estate, I follow enquiries through to viewings. For online stores, I focus on cost per confirmed order and where shoppers drop out."
+    },
+    "portrait": {
+      "src": "assets/images/ahmed-gaber.webp",
+      "width": 1047,
+      "height": 809,
+      "alt": {
+        "ar": "أحمد جابر، متخصص في إدارة الإعلانات",
+        "en": "Ahmed Gaber, media buyer"
+      }
+    },
+    "platforms": [
+      "Meta Ads",
+      "Google Ads",
+      "Snapchat Ads",
+      "TikTok Ads"
+    ],
+    "contact": {
+      "whatsapp": "https://wa.me/201020969108",
+      "email": "ahmedmediabuyer99@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/ahmed-gaber-mediabuyer/"
+    },
+    "downloads": {
+      "ar": "assets/pdf/Ahmed-Gaber-Portfolio-2026-AR.pdf",
+      "en": "assets/pdf/Ahmed-Gaber-Portfolio-2026-EN.pdf",
+      "cv": "assets/downloads/Ahmed-Gaber-CV-ATS-AR.pdf"
+    }
+  },
+  "metaSpend": {
+    "currency": "EGP",
+    "period": null,
+    "periodLabel": {
+      "ar": "وفقًا لآخر صرف في آخر ثلاثة أشهر",
+      "en": "Based on spend over the last 3 months"
+    },
+    "accountCount": 4,
+    "amount": 211252.56,
+    "scope": {
+      "ar": "أربعة حسابات ميتا مقوّمة بالجنيه المصري، وفقًا لآخر صرف في آخر ثلاثة أشهر.",
+      "en": "Four EGP-denominated Meta accounts, based on spend over the last 3 months."
+    },
+    "accounts": [
+      {
+        "label": "Qelaa 1",
+        "amount": 103391.0,
+        "sharePct": 48.94
+      },
+      {
+        "label": "Qelaa",
+        "amount": 52980.72,
+        "sharePct": 25.08
+      },
+      {
+        "label": "VEX Agency 1",
+        "amount": 35614.82,
+        "sharePct": 16.86
+      },
+      {
+        "label": "Qelaa 2",
+        "amount": 19266.02,
+        "sharePct": 9.12
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "qelaa-45",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-11-08",
+        "2026-12-07"
+      ],
+      "title": {
+        "ar": "قلاع • محلات ومكاتب قطعة 45",
+        "en": "Qelaa • Plot 45 retail and offices"
+      },
+      "question": {
+        "ar": "هل يفضّل المشتري أن يترك بياناته أم يسأل مباشرة؟",
+        "en": "Do buyers prefer a callback or an immediate conversation?"
+      },
+      "role": {
+        "ar": "أدرت مسارين للاستفسار عن وحدات أسيوط الجديدة. تتبّعت استمارات ميتا ومحادثات واتساب كلًّا على حدة.",
+        "en": "I managed two enquiry routes in New Assiut and tracked Meta form leads separately from WhatsApp conversations."
+      },
+      "result": {
+        "ar": "سجّل النموذج 96 طلب تواصل بتكلفة 110.08 جنيه للطلب. وبدأت 34 محادثة واتساب بتكلفة 68.14 جنيه للمحادثة.",
+        "en": "Meta forms generated 96 leads at EGP 110.08 each. WhatsApp generated 34 conversation starts at EGP 68.14 each."
+      },
+      "recommendation": {
+        "ar": "قد يستخدم المشتري المسارين. أقترح إزالة التكرار داخل نظام المبيعات ومقارنة تكلفة المعاينة التي حضرها المشتري في كل مسار قبل توزيع الميزانية.",
+        "en": "A buyer may use both routes. I would deduplicate enquiries in the CRM and compare cost per attended viewing before reallocating spend."
+      },
+      "source": {
+        "ar": "مدير إعلانات ميتا، إسناد 7 أيام بعد النقر أو يوم بعد المشاهدة. ملف الأعمال ص 4.",
+        "en": "Meta Ads Manager, 7-day click or 1-day view. Portfolio p. 4."
+      },
+      "data": {
+        "currency": "EGP",
+        "form": {
+          "leads": 96,
+          "spend": 10567.73,
+          "cpl": 110.08
+        },
+        "whatsapp": {
+          "chatStarts": 34,
+          "spend": 2316.77,
+          "costPerChat": 68.14
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/qelaa-45.webp",
+          "width": 720,
+          "height": 900,
+          "alt": {
+            "ar": "إعلان محلات ومكاتب قطعة 45",
+            "en": "Plot 45 retail and office creative"
+          }
+        }
+      ],
+      "creativeUrl": "https://www.facebook.com/122275222310131040/posts/122280492158131040"
+    },
+    {
+      "id": "el-gezawy",
+      "client": "El Gezawy",
+      "sector": "consumer",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "title": {
+        "ar": "الجيزاوي • صاحب القعدة",
+        "en": "El Gezawy • A snack to share"
+      },
+      "question": {
+        "ar": "أي حملة تستحق زيادة الميزانية؟",
+        "en": "Which campaign should get more budget?"
+      },
+      "role": {
+        "ar": "ربطت المنتج بمشاهدة المباراة وقعدة الأصحاب. تابعت حجم المحادثات وتكلفتها في ثلاث حملات تفاعل على ميتا.",
+        "en": "I built the ads around matches and gatherings with friends, then compared chat volume and cost across three Meta engagement campaigns."
+      },
+      "result": {
+        "ar": "بدأت 2,121 محادثة بإنفاق 9,059.37 جنيه. متوسط التكلفة 4.27 جنيه للمحادثة. جلبت الحملة الثالثة 73% من المحادثات، وحققت الأولى أقل تكلفة.",
+        "en": "The campaigns generated 2,121 chat starts on EGP 9,059.37 in spend, averaging EGP 4.27 per chat. Campaign 3 drove 73% of chats. Campaign 1 had the lowest cost."
+      },
+      "recommendation": {
+        "ar": "أقترح توسيع اختبار رسالة الحملة الأولى تدريجيًا ومقارنة نسبة الاستفسارات الجادة بالحملة الثالثة. قد يبدأ الشخص أكثر من محادثة.",
+        "en": "I would test the first message at higher spend and compare its qualified enquiry rate with campaign 3. One person can start several chats."
+      },
+      "source": {
+        "ar": "تقرير شهر أكتوبر للحملات الثلاث، ص 7. اللقطة المرفقة تخص حملة واحدة فقط.",
+        "en": "October report for the three campaigns, p. 7. The screenshot covers one campaign only."
+      },
+      "data": {
+        "currency": "EGP",
+        "rows": [
+          {
+            "campaign": 1,
+            "chatStarts": 224,
+            "spend": 541.91,
+            "costPerChat": 2.42
+          },
+          {
+            "campaign": 2,
+            "chatStarts": 349,
+            "spend": 1684.93,
+            "costPerChat": 4.83
+          },
+          {
+            "campaign": 3,
+            "chatStarts": 1548,
+            "spend": 6832.53,
+            "costPerChat": 4.41
+          }
+        ],
+        "totals": {
+          "chatStarts": 2121,
+          "spend": 9059.37,
+          "costPerChat": 4.27
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/el-gezawy.webp",
+          "width": 1024,
+          "height": 1024,
+          "alt": {
+            "ar": "تصميم صاحب القعدة للجيزاوي",
+            "en": "El Gezawy snack ad"
+          }
+        },
+        {
+          "src": "assets/images/el-gezawy-proof.png",
+          "width": 1066,
+          "height": 751,
+          "alt": {
+            "ar": "لقطة لحملة واحدة تعرض 224 بداية محادثة",
+            "en": "One campaign showing 224 chat starts"
+          }
+        }
+      ],
+      "creativeUrl": "https://facebook.com/p/1413254685194313_122117991921494860"
+    },
+    {
+      "id": "al-ammar",
+      "client": "AL Ammar Marble",
+      "sector": "materials",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2022-01-22",
+        "2025-02-22"
+      ],
+      "title": {
+        "ar": "العمار للرخام • تكلفة الاستفسار",
+        "en": "AL Ammar Marble • Cost per conversation"
+      },
+      "question": {
+        "ar": "هل كانت الحملة الأكبر حجمًا أقل تكلفة للمحادثة؟",
+        "en": "Did the higher-volume campaign also cost less per conversation?"
+      },
+      "role": {
+        "ar": "قارنت حملتين من تقرير الحساب باستخدام نفس المقياس، وهو بدء محادثة. وفصلت نتيجة الحملة عن إجمالي الحساب.",
+        "en": "I compared two campaigns using the same outcome, a conversation start, and kept campaign results separate from account totals."
+      },
+      "result": {
+        "ar": "بدأت 390 محادثة عبر حملة Sales 2May بمتوسط 6.19 ريال، مقابل 131 محادثة عبر حملة Gun-10 Sales بمتوسط 7.81 ريال.",
+        "en": "Sales 2May recorded 390 chat starts at SAR 6.19 each. Gun-10 Sales recorded 131 at SAR 7.81 each."
+      },
+      "recommendation": {
+        "ar": "أقترح تتبّع طلبات عروض الأسعار الناتجة عن كل محادثة. اسم الحملة وحده لا يثبت إتمام بيع.",
+        "en": "I would track which enquiries lead to quote requests. The word “Sales” in a campaign name does not verify a purchase."
+      },
+      "source": {
+        "ar": "تقرير العمار في ميتا. التاريخ يخص نطاق التقرير للحساب، ولكل حملة جدولها. صف المجموعة يكرر نتيجة الحملة.",
+        "en": "AL Ammar Meta report. Dates describe the account reporting window. Each campaign ran on its own schedule. Ad set rows repeat campaign results."
+      },
+      "data": {
+        "currency": "SAR",
+        "periodScope": "account_report",
+        "rows": [
+          {
+            "campaign": "Sales 2May",
+            "chatStarts": 390,
+            "costPerChat": 6.19,
+            "impressions": 414537
+          },
+          {
+            "campaign": "Gun-10 Sales",
+            "chatStarts": 131,
+            "costPerChat": 7.81,
+            "impressions": 146975
+          }
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/ammar-proof.webp",
+          "width": 799,
+          "height": 171,
+          "alt": {
+            "ar": "جدول الحملات والمجموعات الإعلانية في تقرير العمار",
+            "en": "Campaign and ad set rows from the AL Ammar report"
+          }
+        }
+      ],
+      "creativeUrl": null
+    },
+    {
+      "id": "qelaa-8",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "نتائج موثّقة",
+        "en": "Reported results"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-11-01",
+        "2026-11-22"
+      ],
+      "title": {
+        "ar": "قلاع • محلات قطعة 8",
+        "en": "Qelaa • Plot 8 retail units"
+      },
+      "question": {
+        "ar": "كيف نعرف إن كانت خطة السداد مناسبة للمشتري؟",
+        "en": "How can the sales team assess whether a payment plan fits a buyer?"
+      },
+      "role": {
+        "ar": "حددت شرائح الجمهور وصممت أسئلة نموذج الاهتمام بمحلات أسيوط الجديدة.",
+        "en": "I defined audience segments and designed the enquiry form for retail properties in New Assiut."
+      },
+      "result": {
+        "ar": "استقبل النموذج 24 تسجيلًا بإنفاق 4,279.15 جنيه وتكلفة 178.30 جنيه للتسجيل.",
+        "en": "The form generated 24 leads on EGP 4,279.15 in spend at EGP 178.30 per lead."
+      },
+      "recommendation": {
+        "ar": "أقترح تسجيل مدة التقسيط المناسبة في المتابعة وربطها بحضور المعاينة. لا يمكن استنتاج عدد الحجوزات من الاستمارات.",
+        "en": "I would record each lead’s preferred payment term and whether they attended a viewing. The report measures form submissions only."
+      },
+      "source": {
+        "ar": "لقطة مدير إعلانات ميتا، ص 5.",
+        "en": "Meta Ads Manager screenshot, p. 5."
+      },
+      "data": {
+        "currency": "EGP",
+        "leads": 24,
+        "spend": 4279.15,
+        "cpl": 178.3
+      },
+      "images": [
+        {
+          "src": "assets/images/qelaa-8-proof.png",
+          "width": 1352,
+          "height": 761,
+          "alt": {
+            "ar": "تقرير ميتا يعرض 24 تسجيلًا لقطعة 8",
+            "en": "Meta report showing 24 form leads for Plot 8"
+          }
+        }
+      ],
+      "creativeUrl": null
+    },
+    {
+      "id": "doctor-plus",
+      "client": "Doctor Plus",
+      "sector": "services",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Ads",
+      "period": [
+        "2026-10-01",
+        "2026-10-31"
+      ],
+      "title": {
+        "ar": "دكتور بلس • خدمات الممارسين الصحيين",
+        "en": "Doctor Plus • Professional services"
+      },
+      "question": {
+        "ar": "هل تكفي محادثتان للحكم على حملة هدفها المبيعات؟",
+        "en": "Can two conversations tell us how a sales campaign performed?"
+      },
+      "role": {
+        "ar": "فصلت رسائل تجديد التسجيل المهني عن التدريب، وأعددت خطة إعلانات الفيديو وتابعت الحملات الموجهة للسوق السعودي.",
+        "en": "I separated professional registration renewal from training in the creative plan and monitored campaigns targeting Saudi Arabia."
+      },
+      "result": {
+        "ar": "سجّلت ثلاث حملات 19 بداية محادثة بإنفاق 3,206.48 جنيه مصري. استهلكت حملة واحدة 63.1% من الإنفاق وسجّلت محادثتين.",
+        "en": "The three campaigns recorded 19 chat starts on EGP 3,206.48 in spend. One campaign accounted for 63.1% of spend and recorded two chat starts."
+      },
+      "recommendation": {
+        "ar": "كان هدف تلك الحملة المبيعات. أراجع الطلبات المدفوعة وسلامة التتبع قبل الحكم على الميزانية.",
+        "en": "That campaign optimised for sales. I would check paid orders and conversion tracking before changing its budget."
+      },
+      "source": {
+        "ar": "تقرير ميتا، ص 8. العملة جنيه مصري رغم أن السوق سعودي. أهداف الحملات مختلفة.",
+        "en": "Meta report, p. 8. The account uses EGP for the Saudi market. Campaign objectives differ."
+      },
+      "data": {
+        "currency": "EGP",
+        "market": "SA",
+        "rows": [
+          {
+            "campaign": "Doctor Plus",
+            "objective": "sales",
+            "chatStarts": 10,
+            "spend": 694.77
+          },
+          {
+            "campaign": "Doctor Plus 1",
+            "objective": "sales",
+            "chatStarts": 2,
+            "spend": 2023.28
+          },
+          {
+            "campaign": "Doctor Plus 3",
+            "objective": "engagement",
+            "chatStarts": 7,
+            "spend": 488.43
+          }
+        ],
+        "totals": {
+          "spend": 3206.48,
+          "chatStarts": 19
+        }
+      },
+      "images": [
+        {
+          "src": "assets/images/doctor-plus.webp",
+          "width": 900,
+          "height": 1600,
+          "alt": {
+            "ar": "إعلان دكتور بلس لخدمات الممارسين",
+            "en": "Doctor Plus professional services ad"
+          }
+        },
+        {
+          "src": "assets/images/doctor-plus-training.webp",
+          "width": 941,
+          "height": 1672,
+          "alt": {
+            "ar": "نموذج ثانٍ من إعلانات دكتور بلس",
+            "en": "Second Doctor Plus ad"
+          }
+        }
+      ],
+      "creativeUrl": "https://facebook.com/p/1346903785174430_122114255589492479"
+    },
+    {
+      "id": "qelaa-messages",
+      "client": "Qelaa Developments",
+      "sector": "property",
+      "type": {
+        "ar": "تحليل تقرير",
+        "en": "Report analysis"
+      },
+      "platform": "Meta Business Suite",
+      "period": [
+        "2026-11-01",
+        "2026-11-27",
+        "2026-12-01",
+        "2026-12-27"
+      ],
+      "title": {
+        "ar": "قلاع • مصادر الاستفسارات",
+        "en": "Qelaa • Where enquiries came from"
+      },
+      "question": {
+        "ar": "ماذا حدث للرسائل حين تراجعت مشاهدات الإعلانات؟",
+        "en": "What happened to enquiries when ad views fell?"
+      },
+      "role": {
+        "ar": "خلال إدارتي للحساب في ديسمبر، فصلت مصادر المشاهدات عن مصادر الرسائل وقارنت أول 27 يومًا من كل شهر.",
+        "en": "While managing the account in December, I separated views from messaging contacts and compared the first 27 days of each month."
+      },
+      "result": {
+        "ar": "تراجعت مشاهدات الإعلانات بنسبة 9.5%، وارتفع عدد جهات الاتصال عبر الإعلانات من 106 إلى 341. جاءت 341 من أصل 360 جهة اتصال في ديسمبر من الإعلانات.",
+        "en": "Ad views fell 9.5% while contacts from ads increased from 106 to 341. Ads accounted for 341 of the 360 messaging contacts in December."
+      },
+      "recommendation": {
+        "ar": "أقترح فصل أسئلة التوظيف عن طلبات شراء الوحدات قبل قياس جودة الاستفسارات. لا يوضح التقرير تكلفة الاكتساب.",
+        "en": "I would separate job applications from property enquiries before evaluating lead quality. Acquisition cost is unavailable."
+      },
+      "source": {
+        "ar": "تقرير صفحة فيسبوك، ص 6. يوم 27 ديسمبر كان لا يزال جاريًا عند استخراج التقرير.",
+        "en": "Facebook page report, p. 6. The report was captured before 27 December ended."
+      },
+      "data": {
+        "novemberPaidContacts": 106,
+        "decemberPaidContacts": 341,
+        "decemberTotalContacts": 360,
+        "adViewChangePct": -9.5,
+        "netIncrease": 235
+      },
+      "images": [],
+      "creativeUrl": null
+    },
+    {
+      "id": "qudrati",
+      "client": "Qudrati",
+      "sector": "education",
+      "type": {
+        "ar": "استراتيجية وتصميم ومحتوى",
+        "en": "Strategy, design & content"
+      },
+      "platform": "Meta & TikTok Ads",
+      "period": null,
+      "title": {
+        "ar": "قدراتي • استراتيجية الحملات وهوية «نواة قدراتي» وأغلفة التجميعات",
+        "en": "Qudrati • Campaign strategy, book identity & episode covers"
+      },
+      "question": {
+        "ar": "كيف نحوّل محتوى قدراتي واستفسارات الطلاب إلى رحلة تسجيل واضحة وهوية بصرية موحّدة؟",
+        "en": "How do we unify Qudrati’s visual identity and guide student enquiries into a clear enrolment journey?"
+      },
+      "role": {
+        "ar": "أعددت استراتيجية المحتوى والحملات (8 صفحات بعد حذف الأتعاب)، وتصميم اتجاهين لغلاف كتاب «نواة قدراتي» مع قالب داخلي وغلاف ختامي، وسلسلة من 20 غلافًا موحّدًا لحلقات «تجميعات الورقي».",
+        "en": "I prepared the 8-page content and campaign strategy (fees removed), designed two cover concepts plus interior and closing templates for the Qudrati Core book, and produced 20 consistent episode covers for the Paper-test Collection series."
+      },
+      "result": {
+        "ar": "مخرجات موثّقة وجاهزة للعرض: استراتيجية PDF (8 صفحات) + 4 تصاميم لكتاب «نواة قدراتي» + سلسلة 20 غلافًا لحلقات «تجميعات الورقي». لا توجد أرقام إنفاق إعلاني منسوبة لهذه البطاقة.",
+        "en": "Documented deliverables ready to inspect: an 8-page PDF strategy, 4 Qudrati Core book layouts, and a 20-cover episode series. No ad-spend figures are attributed to this card."
+      },
+      "recommendation": {
+        "ar": "أقترح اختبار رسالتين على الجمهور نفسه (القيمة التعليمية مقابل العرض) مع تثبيت صفحة التسجيل على الموبايل، وقياس تكلفة الاشتراك المؤكّد لا عدد النقرات فقط.",
+        "en": "I would A/B test two value propositions on the same audience with the mobile sign-up page fixed, optimising for cost per confirmed enrolment rather than clicks alone."
+      },
+      "source": {
+        "ar": "استراتيجية قدراتي (نسخة منزوعة الأتعاب، 8 صفحات) وأعمال تصميم «نواة قدراتي» و«تجميعات الورقي».",
+        "en": "Sanitized Qudrati strategy (8 pages) and Qudrati Core / Paper-test Collection design deliverables."
+      },
+      "data": {},
+      "images": [
+        {
+          "src": "assets/projects/2026-12-08/qodoraty-core-luxury.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": {
+            "ar": "غلاف نواة قدراتي — النسخة الأولى",
+            "en": "Qudrati Core — First cover concept"
+          }
+        },
+        {
+          "src": "assets/projects/2026-12-08/qodoraty-core-geometry.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": {
+            "ar": "غلاف نواة قدراتي — اتجاه هندسي",
+            "en": "Qudrati Core — Geometric direction"
+          }
+        },
+        {
+          "src": "assets/projects/2026-12-08/qodoraty-core-template.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": {
+            "ar": "قالب صفحات داخلي لكتاب نواة قدراتي",
+            "en": "Qudrati Core interior page template"
+          }
+        },
+        {
+          "src": "assets/projects/2026-12-08/qodoraty-core-closing.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": {
+            "ar": "غلاف ختامي — النجاح والتميّز",
+            "en": "Qudrati Core closing cover"
+          }
+        },
+        {
+          "src": "assets/projects/2026-11-22/qodoraty-cover-01.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "ar": "قدراتي · تجميعات الورقي · الحلقة 1",
+            "en": "Qudrati · Paper-test collection · Episode 1"
+          }
+        },
+        {
+          "src": "assets/projects/2026-11-22/qodoraty-cover-02.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "ar": "قدراتي · تجميعات الورقي · الحلقة 2",
+            "en": "Qudrati · Paper-test collection · Episode 2"
+          }
+        },
+        {
+          "src": "assets/projects/2026-11-22/qodoraty-cover-03.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "ar": "قدراتي · تجميعات الورقي · الحلقة 3",
+            "en": "Qudrati · Paper-test collection · Episode 3"
+          }
+        }
+      ],
+      "creativeUrl": "assets/plans/originals/qodoraty-strategy.pdf",
+      "creativeLabel": {
+        "ar": "افتح استراتيجية قدراتي (PDF · 8 صفحات) ↗",
+        "en": "Open Qudrati strategy (PDF · 8 pages) ↗"
+      }
+    }
+  ],
+  "campaignSnapshots": [
+    {
+      "id": "snap-qelaa-1",
+      "account": "Qelaa 1",
+      "campaigns": 39,
+      "spend": 103391.0,
+      "impressions": 2063618,
+      "reach": 588827,
+      "currency": "EGP",
+      "sector": {
+        "ar": "تطوير عقاري",
+        "en": "Real estate"
+      },
+      "summary": {
+        "ar": "حملات نماذج عملاء ورسائل وتفاعل لمشروعات قلاع، بإجمالي 39 حملة.",
+        "en": "Lead-form, messaging, and engagement campaigns for Qelaa developments across 39 campaigns."
+      },
+      "image": {
+        "src": "assets/images/campaign-qelaa1.webp",
+        "width": 1866,
+        "height": 642,
+        "alt": {
+          "ar": "لقطة جدول حملات حساب Qelaa 1 في مدير إعلانات ميتا",
+          "en": "Qelaa 1 campaign table snapshot from Meta Ads Manager"
+        }
+      }
+    },
+    {
+      "id": "snap-qelaa",
+      "account": "Qelaa",
+      "campaigns": 7,
+      "spend": 52980.72,
+      "impressions": 697654,
+      "reach": 132463,
+      "currency": "EGP",
+      "sector": {
+        "ar": "تطوير عقاري",
+        "en": "Real estate"
+      },
+      "summary": {
+        "ar": "حملات توليد عملاء وواتساب لقطعة 45 ومشروع Lavera Compound وغيرها، بإجمالي 7 حملات.",
+        "en": "Lead-generation and WhatsApp campaigns covering Plot 45, Lavera Compound, and prospecting across 7 campaigns."
+      },
+      "image": {
+        "src": "assets/images/campaign-qelaa.webp",
+        "width": 1852,
+        "height": 447,
+        "alt": {
+          "ar": "لقطة جدول حملات حساب Qelaa في مدير إعلانات ميتا",
+          "en": "Qelaa campaign table snapshot from Meta Ads Manager"
+        }
+      }
+    },
+    {
+      "id": "snap-vex",
+      "account": "VEX Agency 1",
+      "campaigns": 20,
+      "spend": 35614.82,
+      "impressions": 1742312,
+      "reach": 1006236,
+      "currency": "EGP",
+      "sector": {
+        "ar": "حملات متعددة",
+        "en": "Multi-client"
+      },
+      "summary": {
+        "ar": "مجموعة حملات رسائل وتفاعل ومبيعات (منها الجيزاوي ودكتور بلس)، بإجمالي 20 حملة.",
+        "en": "Messaging, engagement, and sales campaigns (including El Gezawy and Doctor Plus) across 20 campaigns."
+      },
+      "image": {
+        "src": "assets/images/campaign-vex.webp",
+        "width": 1857,
+        "height": 662,
+        "alt": {
+          "ar": "لقطة جدول حملات حساب VEX Agency 1 في مدير إعلانات ميتا",
+          "en": "VEX Agency 1 campaign table snapshot from Meta Ads Manager"
+        }
+      }
+    },
+    {
+      "id": "snap-qelaa-2",
+      "account": "Qelaa 2",
+      "campaigns": 10,
+      "spend": 19266.02,
+      "impressions": 351815,
+      "reach": 123531,
+      "currency": "EGP",
+      "sector": {
+        "ar": "تطوير عقاري",
+        "en": "Real estate"
+      },
+      "summary": {
+        "ar": "حملات السكني المفروش وليدز الوحدات التجارية والتفاعل، بإجمالي 10 حملات.",
+        "en": "Furnished residential, commercial lead-form, and engagement campaigns across 10 campaigns."
+      },
+      "image": {
+        "src": "assets/images/campaign-qelaa2.webp",
+        "width": 1852,
+        "height": 405,
+        "alt": {
+          "ar": "لقطة جدول حملات حساب Qelaa 2 في مدير إعلانات ميتا",
+          "en": "Qelaa 2 campaign table snapshot from Meta Ads Manager"
+        }
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "qodoraty-strategy",
+      "title": {
+        "ar": "قدراتي — استراتيجية المحتوى والحملات",
+        "en": "Qudrati — Content & Campaign Strategy"
+      },
+      "format": "PDF",
+      "pages": 8,
+      "category": {
+        "ar": "تعليم وإعلانات",
+        "en": "Education & Paid Media"
+      },
+      "file": "assets/plans/originals/qodoraty-strategy.pdf",
+      "preview": {
+        "src": "assets/plans/previews/qodoraty-page-01.webp",
+        "width": 1150,
+        "height": 642
+      }
+    },
+    {
+      "id": "velora-mall-brand",
+      "title": {
+        "ar": "Velora Mall — دليل الهوية البصرية",
+        "en": "Velora Mall — Visual Brand Guide"
+      },
+      "format": "PDF",
+      "pages": 9,
+      "category": {
+        "ar": "تطوير عقاري",
+        "en": "Real Estate"
+      },
+      "file": "assets/plans/originals/velora-mall-brand.pdf",
+      "preview": {
+        "src": "assets/plans/previews/velora-mall-brand-page-01.webp",
+        "width": 1500,
+        "height": 805
+      }
+    },
+    {
+      "id": "lavera-brand",
+      "title": {
+        "ar": "Lavera — دليل الهوية البصرية",
+        "en": "Lavera — Visual Brand Guide"
+      },
+      "format": "PDF",
+      "pages": 8,
+      "category": {
+        "ar": "تطوير عقاري",
+        "en": "Real Estate"
+      },
+      "file": "assets/plans/originals/lavera-brand.pdf",
+      "preview": {
+        "src": "assets/plans/previews/lavera-brand-page-01.webp",
+        "width": 1500,
+        "height": 805
+      }
+    },
+    {
+      "id": "qelaa-commercial-nov",
+      "title": {
+        "ar": "قلاع — ريلز بيعية لقطعة 8 و13",
+        "en": "Qelaa — Sales Reel Scripts (Plots 8 & 13)"
+      },
+      "format": "DOCX",
+      "pages": 22,
+      "category": {
+        "ar": "سكريبتات إعلانية",
+        "en": "Ad Scripts"
+      },
+      "file": "assets/plans/originals/qelaa-commercial-nov.docx",
+      "preview": {
+        "src": "assets/plans/previews/qelaa-commercial-nov-page-01.webp",
+        "width": 1224,
+        "height": 1584
+      }
+    },
+    {
+      "id": "qelaa-content-platform",
+      "title": {
+        "ar": "قلاع — «طب وبعدين؟» وخطة المحتوى",
+        "en": "Qelaa — Campaign Platform & Content Plan"
+      },
+      "format": "DOCX",
+      "pages": 17,
+      "category": {
+        "ar": "خطة محتوى",
+        "en": "Content Plan"
+      },
+      "file": "assets/plans/originals/qelaa-content-platform.docx",
+      "preview": {
+        "src": "assets/plans/previews/qelaa-content-platform-page-01.webp",
+        "width": 1224,
+        "height": 1584
+      }
+    },
+    {
+      "id": "doctor-content",
+      "title": {
+        "ar": "دكتور بلس — خطة المحتوى والإعلانات",
+        "en": "Doctor Plus — Content & Ad Plan"
+      },
+      "format": "DOCX",
+      "pages": 19,
+      "category": {
+        "ar": "خدمات صحية",
+        "en": "Healthcare Services"
+      },
+      "file": "assets/plans/originals/doctor-content.docx",
+      "preview": {
+        "src": "assets/plans/previews/doctor-content-page-01.webp",
+        "width": 1097,
+        "height": 1419
+      }
+    }
+  ],
+  "htmlPlans": [
+    {
+      "id": "gizawy-dec-calendar",
+      "title": {
+        "ar": "الجيزاوي — تقويم محتوى ديسمبر 2026",
+        "en": "El Gezawy — December 2026 Content Calendar"
+      },
+      "note": {
+        "ar": "9 بوستات ثابتة مع فكرة التصميم والنص والكابشن.",
+        "en": "9 static post concepts with visual direction, on-image copy and captions."
+      },
+      "file": "assets/plans/originals/gizawy-december-2026-content-calendar.html"
+    },
+    {
+      "id": "r3-90-day-brief",
+      "title": {
+        "ar": "خطة وسائط مدفوعة · أول 90 يومًا",
+        "en": "Paid Media Brief · First 90 Days"
+      },
+      "note": {
+        "ar": "موجز هيكلة وتوزيع مراحل الاختبار والتوسع.",
+        "en": "Structured phased brief covering testing and scaling."
+      },
+      "file": "assets/plans/originals/r3-90-day-brief.html"
+    }
+  ],
+  "videoReels": [
+    {
+      "id": "velora-smooth",
+      "category": "realestate",
+      "duration": "0:40",
+      "orientation": "portrait",
+      "title": {
+        "ar": "فيلورا مول — مونتاج معماري",
+        "en": "Velora Mall — Architectural Cut"
+      },
+      "src": "assets/video/velora-smooth.mp4",
+      "poster": "assets/video/posters/velora-smooth-dec08.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "lavera-compound-lifestyle-reel",
+      "category": "realestate",
+      "duration": "0:32",
+      "orientation": "portrait",
+      "title": {
+        "ar": "لافيرا — الحياة داخل الكمبوند",
+        "en": "Lavera — Compound Lifestyle"
+      },
+      "src": "assets/video/lavera-compound-lifestyle-reel.mp4",
+      "poster": "assets/video/posters/lavera-compound-lifestyle-reel.webp",
+      "width": 529,
+      "height": 940
+    },
+    {
+      "id": "qelaa-development-brand-film",
+      "category": "realestate",
+      "duration": "2:03",
+      "orientation": "landscape",
+      "title": {
+        "ar": "قلاع للتطوير العقاري — فيلم المشروعات",
+        "en": "Qelaa Developments — Projects Film"
+      },
+      "src": "assets/video/qelaa-development-brand-film.mp4",
+      "poster": "assets/video/posters/qelaa-development-brand-film.webp",
+      "width": 720,
+      "height": 405
+    },
+    {
+      "id": "hafa-launch",
+      "category": "realestate",
+      "duration": "0:30",
+      "orientation": "portrait",
+      "title": {
+        "ar": "هافا مول — إعلان تشويقي",
+        "en": "Hafa Mall — Launch Teaser"
+      },
+      "src": "assets/video/hafa-launch.mp4",
+      "poster": "assets/video/posters/hafa-launch-dec08.webp",
+      "width": 480,
+      "height": 854
+    },
+    {
+      "id": "gezawy-final-ad",
+      "category": "gezawy",
+      "duration": "0:40",
+      "orientation": "portrait",
+      "title": {
+        "ar": "الجيزاوي — الإعلان النهائي",
+        "en": "El Gezawy — Final Ad Cut"
+      },
+      "src": "assets/reels/optimized/gezawy-final-ad.mp4",
+      "poster": "assets/reels/posters/gezawy-final-ad.webp",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "id": "gezawy-mixed-media-final",
+      "category": "gezawy",
+      "duration": "0:30",
+      "orientation": "portrait",
+      "title": {
+        "ar": "الجيزاوي — ميديا مختلطة",
+        "en": "El Gezawy — Mixed Media Reel"
+      },
+      "src": "assets/reels/optimized/gezawy-mixed-media-final.mp4",
+      "poster": "assets/reels/posters/gezawy-mixed-media-final.webp",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "id": "doctor-plus-early-renewal",
+      "category": "services",
+      "duration": "0:18",
+      "orientation": "portrait",
+      "title": {
+        "ar": "دكتور بلس — التجديد المبكر للتسجيل",
+        "en": "Doctor Plus — Early Renewal"
+      },
+      "src": "assets/video/doctor-plus-early-renewal.mp4",
+      "poster": "assets/video/posters/doctor-plus-early-renewal.webp",
+      "width": 412,
+      "height": 732
+    },
+    {
+      "id": "doctor-plus-training-programs",
+      "category": "services",
+      "duration": "0:23",
+      "orientation": "portrait",
+      "title": {
+        "ar": "دكتور بلس — الشهادات والدورات الصحية",
+        "en": "Doctor Plus — Training Programs"
+      },
+      "src": "assets/video/doctor-plus-training-programs.mp4",
+      "poster": "assets/video/posters/doctor-plus-training-programs.webp",
+      "width": 412,
+      "height": 732
+    },
+    {
+      "id": "turki-mujallad-law-brand-reel",
+      "category": "services",
+      "duration": "0:41",
+      "orientation": "portrait",
+      "title": {
+        "ar": "تركي مجلد — الهوية القانونية",
+        "en": "Turki Mujallad — Legal Brand Reel"
+      },
+      "src": "assets/video/turki-mujallad-law-brand-reel.mp4",
+      "poster": "assets/video/posters/turki-mujallad-law-brand-reel.webp",
+      "width": 412,
+      "height": 732
+    },
+    {
+      "id": "truffle-burger-product-reel",
+      "category": "ai",
+      "duration": "0:10",
+      "orientation": "portrait",
+      "title": {
+        "ar": "ترفل برقر — ريلز المنتج",
+        "en": "Truffle Burger — Product Reel"
+      },
+      "src": "assets/video/truffle-burger-product-reel.mp4",
+      "poster": "assets/video/posters/truffle-burger-product-reel.webp",
+      "width": 529,
+      "height": 940
+    },
+    {
+      "id": "new-tech-digital-marketing-reel",
+      "category": "ai",
+      "duration": "0:33",
+      "orientation": "portrait",
+      "title": {
+        "ar": "نيو تك — التسويق الرقمي",
+        "en": "New Tech — Digital Marketing"
+      },
+      "src": "assets/video/new-tech-digital-marketing-reel.mp4",
+      "poster": "assets/video/posters/new-tech-digital-marketing-reel.webp",
+      "width": 412,
+      "height": 732
+    },
+    {
+      "id": "engineering-survey-to-facade",
+      "category": "ai",
+      "duration": "0:32",
+      "orientation": "portrait",
+      "title": {
+        "ar": "قلاع الهندسة — من المساحة إلى الواجهات",
+        "en": "Qelaa Engineering — Survey to Facade"
+      },
+      "src": "assets/video/engineering-survey-to-facade.mp4",
+      "poster": "assets/video/posters/engineering-survey-to-facade.webp",
+      "width": 412,
+      "height": 732
+    }
+  ],
+  "publishedPosts": [
+    {
+      "id": "dec-velora-beyond",
+      "brand": {
+        "ar": "قلاع للتطوير العقاري",
+        "en": "Qelaa Developments"
+      },
+      "title": {
+        "ar": "فيلورا مول — أبعد من التسوّق",
+        "en": "Velora Mall — Beyond Shopping"
+      },
+      "date": "2026-12-05",
+      "url": "https://www.facebook.com/reel/3017607178589991/",
+      "src": "assets/images/velora.webp",
+      "width": 810,
+      "height": 1440
+    },
+    {
+      "id": "dec-gizawy-get-together",
+      "brand": {
+        "ar": "الجيزاوي",
+        "en": "El Gezawy"
+      },
+      "title": {
+        "ar": "صاحب القعدة بيتطلب بالاسم",
+        "en": "Asked for by name"
+      },
+      "date": "2026-12-04",
+      "url": "https://www.facebook.com/reel/1952108429100471/",
+      "src": "assets/images/gezawy-reel.webp",
+      "width": 810,
+      "height": 1440
+    },
+    {
+      "id": "dec-qelaa-plot45-retail",
+      "brand": {
+        "ar": "قلاع للتطوير العقاري",
+        "en": "Qelaa Developments"
+      },
+      "title": {
+        "ar": "ريلز المحلات في قطعة 45",
+        "en": "Plot 45 retail reel"
+      },
+      "date": "2026-12-03",
+      "url": "https://www.facebook.com/reel/2138675100123680/",
+      "src": "assets/images/qelaa-reel.webp",
+      "width": 810,
+      "height": 1440
+    },
+    {
+      "id": "dec-velora-mall-concept",
+      "brand": {
+        "ar": "قلاع للتطوير العقاري",
+        "en": "Qelaa Developments"
+      },
+      "title": {
+        "ar": "فكرة المول التجاري والإداري",
+        "en": "Commercial & admin mall concept"
+      },
+      "date": "2026-12-01",
+      "url": "https://www.facebook.com/reel/1485052960258501/",
+      "src": "assets/social/2026-12-08/velora-mall-concept.webp",
+      "width": 810,
+      "height": 1440
+    },
+    {
+      "id": "dec-gizawy-winter",
+      "brand": {
+        "ar": "الجيزاوي",
+        "en": "El Gezawy"
+      },
+      "title": {
+        "ar": "صاحب قعدة الشتا",
+        "en": "Winter gathering post"
+      },
+      "date": "2026-11-30",
+      "url": "https://www.facebook.com/122116677783494860/posts/122131171785494860",
+      "src": "assets/social/2026-12-08/gizawy-winter.webp",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "id": "dec-qelaa-construction-video",
+      "brand": {
+        "ar": "قلاع للتطوير العقاري",
+        "en": "Qelaa Developments"
+      },
+      "title": {
+        "ar": "من قلب التنفيذ",
+        "en": "From the construction site"
+      },
+      "date": "2026-11-29",
+      "url": "https://www.facebook.com/reel/1453197666415208/",
+      "src": "assets/social/2026-12-08/qelaa-construction-video.webp",
+      "width": 810,
+      "height": 1440
+    },
+    {
+      "id": "dec-qelaa-field-progress",
+      "brand": {
+        "ar": "قلاع للتطوير العقاري",
+        "en": "Qelaa Developments"
+      },
+      "title": {
+        "ar": "متابعة الحفر والتجهيز",
+        "en": "Site preparation update"
+      },
+      "date": "2026-11-29",
+      "url": "https://www.facebook.com/122275222310131040/posts/122280559820131040",
+      "src": "assets/social/2026-12-08/qelaa-field-progress.webp",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "id": "dec-doctor-service",
+      "brand": {
+        "ar": "دكتور بلس",
+        "en": "Doctor Plus"
+      },
+      "title": {
+        "ar": "معالجة الانقطاع والتسجيل",
+        "en": "Handling registration gap"
+      },
+      "date": "2026-11-24",
+      "url": "https://www.facebook.com/122114171283492479/posts/122122595529492479",
+      "src": "assets/social/2026-12-08/doctor-service.webp",
+      "width": 720,
+      "height": 788
+    }
+  ],
+  "creatives": [
+    {
+      "id": "velora",
+      "title": {
+        "ar": "فيلورا مول",
+        "en": "Velora Mall"
+      },
+      "description": {
+        "ar": "جولة تبدأ من الشارع لتوضيح تجربة الوصول للمول.",
+        "en": "A street-level tour shows how shoppers approach the mall."
+      },
+      "url": "https://www.facebook.com/reel/3017607178589991/",
+      "poster": {
+        "src": "assets/images/velora.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل فيلورا مول",
+          "en": "Velora Mall reel cover"
+        }
+      }
+    },
+    {
+      "id": "gezawy-reel",
+      "title": {
+        "ar": "الجيزاوي",
+        "en": "El Gezawy"
+      },
+      "description": {
+        "ar": "لحظة تجمع الأصدقاء تعطي المنتج دورًا في القصة.",
+        "en": "A gathering gives the product a role in the story."
+      },
+      "url": "https://www.facebook.com/reel/1952108429100471/",
+      "poster": {
+        "src": "assets/images/gezawy-reel.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل الجيزاوي",
+          "en": "El Gezawy reel cover"
+        }
+      }
+    },
+    {
+      "id": "qelaa-reel",
+      "title": {
+        "ar": "قطعة 45",
+        "en": "Plot 45"
+      },
+      "description": {
+        "ar": "يجيب المقدم عن أسئلة المشتري حول المحلات.",
+        "en": "A presenter answers questions about available shops."
+      },
+      "url": "https://www.facebook.com/reel/2138675100123680/",
+      "poster": {
+        "src": "assets/images/qelaa-reel.webp",
+        "width": 810,
+        "height": 1440,
+        "alt": {
+          "ar": "غلاف ريل قطعة 45",
+          "en": "Plot 45 reel cover"
+        }
+      }
+    }
+  ],
+  "demos": [
+    {
+      "id": "riwaq",
+      "title": {
+        "ar": "رِواق",
+        "en": "Riwaq"
+      },
+      "instruction": {
+        "ar": "اختر المساحة وموعد المعاينة ثم راجع الملخص.",
+        "en": "Select a unit size and viewing time, then review the summary."
+      },
+      "language": "ar",
+      "url": "assets/demos/riwaq.html",
+      "poster": {
+        "src": "assets/images/riwaq-preview.webp",
+        "width": 1180,
+        "height": 850,
+        "alt": {
+          "ar": "معاينة صفحة رِواق",
+          "en": "Riwaq page preview"
+        }
+      },
+      "proposedEvents": [
+        "ViewContent",
+        "Lead"
+      ]
+    },
+    {
+      "id": "hail",
+      "title": {
+        "ar": "دار الهيل",
+        "en": "Dar Al Hail"
+      },
+      "instruction": {
+        "ar": "غيّر حجم العبوة وعددها وراجع قيمة السلة.",
+        "en": "Change the pack size and quantity to see the cart total."
+      },
+      "language": "ar",
+      "url": "assets/demos/hail.html",
+      "poster": {
+        "src": "assets/images/hail-preview.webp",
+        "width": 1180,
+        "height": 850,
+        "alt": {
+          "ar": "معاينة صفحة دار الهيل",
+          "en": "Dar Al Hail page preview"
+        }
+      },
+      "proposedEvents": [
+        "AddToCart",
+        "Purchase"
+      ]
+    },
+    {
+      "id": "maeda",
+      "title": {
+        "ar": "مائدة",
+        "en": "Maeda"
+      },
+      "instruction": {
+        "ar": "نموذج صفحة حجز طاولة مطعم لاختبار وضوح عرض الحجز على الموبايل.",
+        "en": "Restaurant table-booking prototype designed to test mobile reservation clarity."
+      },
+      "language": "ar",
+      "url": "landing/maeda-table/index.html",
+      "poster": {
+        "src": "assets/landing-pages/maeda-table-hero.webp",
+        "width": 1240,
+        "height": 992,
+        "alt": {
+          "ar": "معاينة صفحة مائدة لحجز المطعم",
+          "en": "Maeda restaurant booking page preview"
+        }
+      },
+      "proposedEvents": [
+        "ViewContent",
+        "Lead"
+      ]
+    },
+    {
+      "id": "madar",
+      "title": {
+        "ar": "مدار",
+        "en": "Madar"
+      },
+      "instruction": {
+        "ar": "نموذج صفحة تسجيل في ورشة إعلانات لاختبار وضوح الوعد وزر التسجيل.",
+        "en": "Ad-workshop registration prototype focused on offer clarity and sign-up flow."
+      },
+      "language": "ar",
+      "url": "landing/madar-workshop/index.html",
+      "poster": {
+        "src": "assets/landing-pages/madar-workshop-hero.webp",
+        "width": 1240,
+        "height": 992,
+        "alt": {
+          "ar": "معاينة صفحة مدار لتسجيل الورشة",
+          "en": "Madar workshop registration page preview"
+        }
+      },
+      "proposedEvents": [
+        "ViewContent",
+        "CompleteRegistration"
+      ]
+    }
+  ]
+}
